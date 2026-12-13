@@ -1,4 +1,4 @@
-\# Tələbələrin kurslara qeydiyyatı
+# Tələbələrin kurslara qeydiyyatı
 
 
 
@@ -10,13 +10,13 @@ DBMS: PostgreSQL 16
 
 
 
-\## Layihə haqqında
+## Layihə haqqında
 
 Qeydiyyat ofisinin bir böyük cədvəlində məlumatlar təkrarlanır və səhvlər yaranır. Bu layihədə həmin cədvəli normallaşdırıb ayrı-ayrı cədvəllərdən ibarət baza qururam.
 
 
 
-\## İşlətmə ardıcıllığı
+## İşlətmə ardıcıllığı
 
 schema.sql → data.sql → queries.sql
 
